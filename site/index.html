@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bairro Vendas - Teste da API</title>
+  </head>
+  <body style="font-family: sans-serif; max-width: 640px; margin: 24px auto; padding: 0 16px">
+    <h1>Teste da API</h1>
+
+    <form id="login-form">
+      <p><input id="email" type="email" placeholder="E-mail" required style="width: 100%; padding: 8px" /></p>
+      <p><input id="senha" type="password" placeholder="Senha" required style="width: 100%; padding: 8px" /></p>
+      <button type="submit" style="padding: 10px 16px">Entrar</button>
+    </form>
+
+    <section id="painel" hidden>
+      <button id="btn-listar" style="padding: 10px 16px">Listar produtos em estoque</button>
+      <button id="btn-vender" style="padding: 10px 16px">Vender 1 un. (Pix)</button>
+      <button id="btn-resumo" style="padding: 10px 16px">Resumo de 7 dias</button>
+    </section>
+
+    <pre id="saida" style="background: #f3f4f6; padding: 12px; overflow: auto"></pre>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
